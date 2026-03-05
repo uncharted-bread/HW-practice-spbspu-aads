@@ -22,5 +22,19 @@ T* merge(const T* a, size_t sa, const T* b, size_t sb, T* c)
     ++out;
   }
 
+  while (a != end_a)
+  {
+    *out = *a;
+    ++a;
+    ++out;
+  }
+
+  while (b != end_b)
+  {
+    *out = *b;
+    ++b;
+    ++out;
+  }
+
   return out;
 }
